@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+
+
+
+<meta property="og:title" content="Título da sua página">
+<meta property="og:description" content="Breve descrição da sua página">
+<meta property="og:url" content="https://www.seusite.com/pagina">
+<meta property="og:image" content="hhttps://markondez.github.io/otempodedeus/imagem.png">
+
+
+
+
+
+
+
+
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Bom dia, meu amor ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,.95), transparent 24%),
+        radial-gradient(circle at 85% 80%, rgba(255,255,255,.8), transparent 28%),
+        linear-gradient(135deg, #ffe3ec, #fff8e7 48%, #ffd6e2);
+      color: #8d1238;
+    }
+    .card {
+      position: relative;
+      z-index: 2;
+      width: min(90vw, 650px);
+      padding: clamp(28px, 6vw, 56px) 22px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 30px;
+      background: rgba(255,255,255,.72);
+      box-shadow: 0 20px 60px rgba(160, 40, 80, .16);
+      backdrop-filter: blur(7px);
+      animation: appear 1s ease both;
+    }
+    .little-heart { font-size: clamp(2rem, 6vw, 3.5rem); animation: heartbeat 1.5s infinite; }
+    h1 {
+      margin: 12px 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.1rem, 7vw, 4.5rem);
+      line-height: 1.1;
+      color: #b51f4c;
+      text-shadow: 0 2px 0 #fff;
+    }
+    .love {
+      margin: 10px 0 20px;
+      font-size: clamp(2rem, 7vw, 4rem);
+      font-weight: 800;
+      color: #e52b58;
+      text-shadow: 2px 3px 0 rgba(255, 190, 205, .7);
+    }
+    .subtitle { font-size: clamp(1rem, 3vw, 1.2rem); color: #87445a; }
+    .hint { margin-top: 24px; font-size: .85rem; color: #a36a7c; }
+    .balloon {
+      position: fixed;
+      z-index: 1;
+      bottom: -140px;
+      width: var(--w, 54px);
+      height: calc(var(--w, 54px) * 1.23);
+      border-radius: 50% 50% 46% 46%;
+      background: var(--color, #f44366);
+      box-shadow: inset -9px -8px 0 rgba(0,0,0,.08), inset 8px 7px 0 rgba(255,255,255,.25), 0 8px 14px rgba(100,20,50,.12);
+      animation: rise var(--duration, 7s) linear forwards;
+      pointer-events: none;
+    }
+    .balloon::before {
+      content: "";
+      position: absolute;
+      left: 50%; bottom: -7px;
+      transform: translateX(-50%);
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-bottom: 0;
+      border-top: 10px solid var(--color, #f44366);
+    }
+    .balloon::after {
+      content: "";
+      position: absolute;
+      top: calc(100% + 4px); left: 50%;
+      width: 1px; height: 55px;
+      background: rgba(110,70,80,.45);
+      transform: rotate(4deg);
+      transform-origin: top;
+    }
+    .confetti {
+      position: fixed;
+      z-index: 3;
+      top: -15px;
+      width: 9px; height: 14px;
+      background: var(--color);
+      animation: confettiFall var(--duration) ease-in forwards;
+      pointer-events: none;
+    }
+    .sparkle {
+      position: fixed; z-index: 1; pointer-events: none;
+      animation: sparkle 1.5s ease-out forwards;
+      font-size: 22px;
+    }
+    @keyframes rise {
+      0% { transform: translate3d(0, 0, 0) rotate(-8deg); }
+      25% { transform: translate3d(25px, -28vh, 0) rotate(8deg); }
+      55% { transform: translate3d(-22px, -60vh, 0) rotate(-7deg); }
+      100% { transform: translate3d(18px, -125vh, 0) rotate(9deg); }
+    }
+    @keyframes confettiFall {
+      0% { transform: translateY(-5vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(115vh) rotate(720deg); opacity: 0; }
+    }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(18px) scale(.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.16); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.1); }
+    }
+    @keyframes sparkle {
+      0% { opacity: 0; transform: scale(.4) rotate(0); }
+      30% { opacity: 1; }
+      100% { opacity: 0; transform: scale(1.4) rotate(35deg) translateY(-35px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card" aria-live="polite">
+    <div class="little-heart">❤️</div>
+    <h1>Bom dia, meu Amor.</h1>
+    <div class="love">Te amo! 💋</div>
+    <div class="subtitle">Que seu dia seja lindo, leve e cheio de bênçãos. 🌷</div>
+    <div class="hint">Excelente terça-feira ❤️</div>
+  </main>
+
+  <script>
+    const colors = ["#f72555", "#ffbe0b", "#fb5607", "#ff70a6", "#9b5de5", "#00bbf9", "#06d6a0", "#e63946"];
+    const random = (min, max) => Math.random() * (max - min) + min;
+
+    function createBalloon(x, delay = 0) {
+      const balloon = document.createElement("div");
+      balloon.className = "balloon";
+      balloon.style.left = x + "vw";
+      balloon.style.setProperty("--w", random(34, 70) + "px");
+      balloon.style.setProperty("--color", colors[Math.floor(Math.random() * colors.length)]);
+      balloon.style.setProperty("--duration", random(5.5, 9) + "s");
+      balloon.style.animationDelay = delay + "s";
+      document.body.appendChild(balloon);
+      balloon.addEventListener("animationend", () => balloon.remove());
+    }
+
+    function createConfetti() {
+      for (let i = 0; i < 100; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti";
+        piece.style.left = random(0, 100) + "vw";
+        piece.style.setProperty("--color", colors[Math.floor(Math.random() * colors.length)]);
+        piece.style.setProperty("--duration", random(2.5, 5) + "s");
+        piece.style.animationDelay = random(0, 1.2) + "s";
+        piece.style.transform = `rotate(${random(0, 360)}deg)`;
+        document.body.appendChild(piece);
+        piece.addEventListener("animationend", () => piece.remove());
+      }
+    }
+
+    function createSparkles() {
+      const symbols = ["💖", "✨", "💕", "❤️", "🌟"];
+      for (let i = 0; i < 22; i++) {
+        const spark = document.createElement("div");
+        spark.className = "sparkle";
+        spark.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        spark.style.left = random(3, 94) + "vw";
+        spark.style.top = random(5, 90) + "vh";
+        spark.style.animationDelay = random(0, 1.2) + "s";
+        document.body.appendChild(spark);
+        spark.addEventListener("animationend", () => spark.remove());
+      }
+    }
+
+    // Grande explosão inicial ao abrir ou atualizar a página.
+    function celebration() {
+      for (let i = 0; i < 54; i++) {
+        createBalloon(random(0, 100), random(0, 1.8));
+      }
+      createConfetti();
+      createSparkles();
+
+      // Alguns balões continuam subindo para manter a animação viva.
+      let count = 0;
+      const interval = setInterval(() => {
+        createBalloon(random(0, 100), 0);
+        count++;
+        if (count >= 18) clearInterval(interval);
+      }, 450);
+    }
+
+    window.addEventListener("load", celebration);
+  </script>
+</body>
+</html>
